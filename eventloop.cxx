@@ -3,14 +3,17 @@ module;
 #include <sys/eventfd.h>
 #include <unistd.h>
 
-module Muduo.Core;
+module Muduo:EventLoop.impl;
 
-import Muduo.Logger;
+import :EPoll;
+import :Logger;
+import :Channel;
+import :EventLoop;
 
 namespace ltt
 {
 
-EventLoop::EventLoop(): m_id {m_next_id++}, m_epoll {std::make_unique<EPoll>(this)}
+EventLoop::EventLoop(): m_id {m_next_id++}, m_epoll {std::make_unique<EPoll>()}
 {
     LOG_FUNC_BEGIN();
     LOG_INFO("EventLoop[{}] created in thread[{}]", m_id, m_thread_id);

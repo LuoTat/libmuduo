@@ -1,17 +1,19 @@
-export module Muduo.Core:EventLoop;
+export module Muduo:EventLoop;
 
 import std;
-import Muduo.Timestamp;
-import :Forward;
+import :Timestamp;
 
-namespace ltt
+export namespace ltt
 {
+
+class EPoll;
+class Channel;
 
 /*
  * 事件循环类
  * 主要包含了两个大模块 Channel 和 EPoll
  */
-export class EventLoop
+class EventLoop
 {
 public:
     using Task              = std::function<void()>;

@@ -1,10 +1,28 @@
 ---
-Checks: 'clang-diagnostic-*,boost-*,bugprone-*,clang-analyzer-*,concurrency-*,cppcoreguidelines-*,misc-*,modernize-*,performance-*,portability-*,readability-*,-bugprone-easily-swappable-parameters,-cppcoreguidelines-avoid-magic-numbers,-cppcoreguidelines-pro-bounds-pointer-arithmetic,-readability-magic-numbers'
+Checks: >
+    boost-*,
+    bugprone-*,
+    clang-analyzer-*,
+    concurrency-*,
+    cppcoreguidelines-*,
+    misc-*,
+    modernize-*,
+    performance-*,
+    portability-*,
+    readability-*,
+    -bugprone-easily-swappable-parameters,
+    -bugprone-narrowing-conversions,
+    -bugprone-switch-missing-default-case,
+    -cppcoreguidelines-avoid-c-arrays,
+    -cppcoreguidelines-avoid-magic-numbers,
+    -cppcoreguidelines-narrowing-conversions,
+    -cppcoreguidelines-pro-bounds-pointer-arithmetic,
+    -cppcoreguidelines-pro-type-vararg,
+    -modernize-avoid-c-arrays,
+    -readability-magic-numbers,
 CheckOptions:
     boost-use-ranges.UseReversePipe: 'true'
     bugprone-misplaced-widening-cast.CheckImplicitCasts: 'true'
-    bugprone-narrowing-conversions.PedanticMode: 'true'
-    bugprone-narrowing-conversions.WarnWithinTemplateInstantiation: 'true'
     bugprone-sizeof-expression.WarnOnSizeOfIntegerExpression: 'true'
     bugprone-sizeof-expression.WarnOnSizeOfPointer: 'true'
     bugprone-suspicious-enum-usage.StrictMode: 'true'

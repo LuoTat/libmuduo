@@ -1,6 +1,8 @@
-module Muduo.EventLoopThread;
+module Muduo:EventLoopThread.impl;
 
-import Muduo.Logger;
+import :Logger;
+import :EventLoop;
+import :EventLoopThread;
 
 namespace ltt
 {

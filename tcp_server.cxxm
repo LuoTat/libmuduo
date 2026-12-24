@@ -1,16 +1,24 @@
-export module Muduo.TCPCore:TcpServer;
+export module Muduo:TcpServer;
 
 import std;
-import Muduo.Core;
-import Muduo.SockAddress;
-import Muduo.Acceptor;
-import Muduo.EventLoopThreadPool;
-import :Forward;
+import :Timestamp;
+import :SockAddress;
 
-namespace ltt
+export namespace ltt
 {
 
-export class TcpServer
+class Buffer;
+class Acceptor;
+class EventLoop;
+class TcpConnection;
+class EventLoopThreadPool;
+
+using TcpConnectionPtr          = std::shared_ptr<TcpConnection>;
+using ConnectionChangedCallback = std::function<void(TcpConnectionPtr)>;
+using REventCallback            = std::function<void(TcpConnectionPtr, Buffer*, Timestamp)>;
+using WEventCallback            = std::function<void(TcpConnectionPtr)>;
+
+class TcpServer
 {
 public:
     using ThreadInitCallback = std::function<void(EventLoop*)>;

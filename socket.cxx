@@ -4,9 +4,10 @@ module;
 #include <netinet/tcp.h>
 #include <unistd.h>
 
-module Muduo.Socket;
+module Muduo:Socket.impl;
 
-import Muduo.Logger;
+import :Logger;
+import :Socket;
 
 namespace ltt
 {

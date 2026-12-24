@@ -1,11 +1,11 @@
 module;
 #include <sys/types.h>
 
-export module Muduo.Buffer;
+export module Muduo:Buffer;
 
 import std;
 
-namespace ltt
+export namespace ltt
 {
 
 /*
@@ -13,7 +13,7 @@ namespace ltt
  * |----------|----------|----------|
  * 0    reader_index  writer_index
  */
-export class Buffer
+class Buffer
 {
 public:
     static constexpr std::size_t m_Prepend_Size {8};

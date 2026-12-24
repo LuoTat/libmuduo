@@ -1,6 +1,7 @@
-module Muduo.Logger;
+module Muduo:Logger.impl;
 
-import Muduo.Timestamp;
+import :Logger;
+import :Timestamp;
 
 namespace ltt
 {

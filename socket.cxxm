@@ -1,12 +1,12 @@
-export module Muduo.Socket;
+module Muduo:Socket;
 
 import std;
-import Muduo.SockAddress;
+import :SockAddress;
 
 namespace ltt
 {
 
-export class Socket
+class Socket
 {
 public:
     explicit Socket(int sockfd);

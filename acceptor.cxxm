@@ -1,14 +1,15 @@
-export module Muduo.Acceptor;
+module Muduo:Acceptor;
 
 import std;
-import Muduo.Core;
-import Muduo.Socket;
-import Muduo.SockAddress;
+import :Socket;
+import :Channel;
 
 namespace ltt
 {
 
-export class Acceptor
+class EventLoop;
+
+class Acceptor
 {
 public:
     using NewConnectionCallback = std::function<void(int, SockAddress)>;

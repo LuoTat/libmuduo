@@ -4,9 +4,14 @@ module;
 #include <sys/types.h>
 #include <unistd.h>
 
-module Muduo.TCPCore;
+module Muduo:TcpConnection.impl;
 
-import Muduo.Logger;
+import :Logger;
+import :Socket;
+import :Channel;
+import :EventLoop;
+import :TcpServer;
+import :TcpConnection;
 
 namespace ltt
 {

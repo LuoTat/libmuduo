@@ -2,9 +2,10 @@ module;
 #include <arpa/inet.h>
 #include <cerrno>
 
-module Muduo.SockAddress;
+module Muduo:SockAddress.impl;
 
-import Muduo.Logger;
+import :Logger;
+import :SockAddress;
 
 namespace ltt
 {

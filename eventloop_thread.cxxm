@@ -1,12 +1,13 @@
-export module Muduo.EventLoopThread;
+module Muduo:EventLoopThread;
 
 import std;
-import Muduo.Core;
 
 namespace ltt
 {
 
-export class EventLoopThread
+class EventLoop;
+
+class EventLoopThread
 {
 public:
     using ThreadInitCallback = std::function<void(EventLoop*)>;

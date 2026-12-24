@@ -1,11 +1,11 @@
-export module Muduo.Timestamp;
+export module Muduo:Timestamp;
 
 import std;
 
-namespace ltt
+export namespace ltt
 {
 
-export class Timestamp
+class Timestamp
 {
 public:
     Timestamp();

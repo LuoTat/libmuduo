@@ -1,18 +1,27 @@
-export module Muduo.TCPCore:TcpConnection;
+export module Muduo:TcpConnection;
 
 import std;
-import Muduo.Core;
-import Muduo.Buffer;
-import Muduo.Socket;
-import Muduo.Timestamp;
-import Muduo.SockAddress;
-import :Forward;
+import :Buffer;
+import :Timestamp;
+import :SockAddress;
 
-namespace ltt
+export namespace ltt
 {
 
-export class TcpConnection: public std::enable_shared_from_this<TcpConnection>
+class Socket;
+class Channel;
+class EventLoop;
+class TcpServer;
+class TcpConnection;
 
+using TcpConnectionPtr          = std::shared_ptr<TcpConnection>;
+using ConnectionChangedCallback = std::function<void(TcpConnectionPtr)>;
+using REventCallback            = std::function<void(TcpConnectionPtr, Buffer*, Timestamp)>;
+using WEventCallback            = std::function<void(TcpConnectionPtr)>;
+using CloseCallback             = std::function<void(TcpConnectionPtr)>;
+using HighWaterMarkCallback     = std::function<void(TcpConnectionPtr, std::size_t)>;
+
+class TcpConnection: public std::enable_shared_from_this<TcpConnection>
 {
 public:
     TcpConnection(
@@ -65,7 +74,7 @@ private:
         Connecting,       // 正在连接
         Connected,        // 已连接
         Disconnecting,    // 正在断开连接
-        Disconnected      // 已经断开连接
+        Disconnected,     // 已经断开连接
     };
 
     /*

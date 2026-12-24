@@ -1,4 +1,6 @@
-module Muduo.Timestamp;
+module Muduo:Timestamp.impl;
+
+import :Timestamp;
 
 namespace ltt
 {

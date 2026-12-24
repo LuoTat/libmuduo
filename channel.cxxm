@@ -1,13 +1,14 @@
-export module Muduo.Core:Channel;
+module Muduo:Channel;
 
 import std;
-import Muduo.Timestamp;
-import :Forward;
 
 namespace ltt
 {
 
-export class Channel
+class EPoll;
+class Timestamp;
+
+class Channel
 {
 public:
     using EventCallback  = std::function<void()>;

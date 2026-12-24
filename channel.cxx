@@ -1,9 +1,12 @@
 module;
 #include <sys/epoll.h>
 
-module Muduo.Core;
+module Muduo:Channel.impl;
 
-import Muduo.Logger;
+import :EPoll;
+import :Logger;
+import :Channel;
+import :Timestamp;
 
 namespace ltt
 {

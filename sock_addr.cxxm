@@ -1,14 +1,14 @@
 module;
 #include <netinet/in.h>
 
-export module Muduo.SockAddress;
+export module Muduo:SockAddress;
 
 import std;
 
-namespace ltt
+export namespace ltt
 {
 
-export class SockAddress
+class SockAddress
 {
 public:
     explicit SockAddress(std::string ip = "0.0.0.0", std::uint16_t port = 0);

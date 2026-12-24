@@ -1,12 +1,12 @@
 module;
-#include <algorithm>
 #include <cerrno>
 #include <sys/uio.h>
 #include <unistd.h>
 
-module Muduo.Buffer;
+module Muduo:Buffer.impl;
 
-import Muduo.Logger;
+import :Buffer;
+import :Logger;
 
 namespace ltt
 {

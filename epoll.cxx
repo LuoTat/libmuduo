@@ -3,9 +3,12 @@ module;
 #include <sys/epoll.h>
 #include <unistd.h>
 
-module Muduo.Core;
+module Muduo:EPoll.impl;
 
-import Muduo.Logger;
+import :EPoll;
+import :Logger;
+import :Channel;
+import :Timestamp;
 
 namespace ltt
 {
@@ -42,7 +45,7 @@ std::string get_ready_events_string(std::uint32_t events)
 
 }    // namespace
 
-EPoll::EPoll(EventLoop* loop): m_loop {loop}, m_epoll_fd {epoll_create1(EPOLL_CLOEXEC)}
+EPoll::EPoll(): m_epoll_fd {epoll_create1(EPOLL_CLOEXEC)}
 {
     LOG_FUNC_BEGIN();
     if (m_epoll_fd < 0)
