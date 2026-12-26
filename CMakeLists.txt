@@ -2,20 +2,20 @@ cmake_minimum_required(VERSION 4.5.2)
 
 project(libmuduo VERSION 1.0.0)
 
-add_library(libmuduo STATIC)
-add_library(LTT::libmuduo ALIAS libmuduo)
-target_compile_features(libmuduo PUBLIC cxx_std_26)
-target_sources(libmuduo
+add_library(muduo STATIC)
+add_library(LTT::muduo ALIAS muduo)
+target_compile_features(muduo PUBLIC cxx_std_26)
+target_sources(muduo
     PUBLIC
     FILE_SET public_modules TYPE CXX_MODULES FILES
-    include/muduo.cxxm
-    include/buffer.cxxm
-    include/eventloop.cxxm
-    include/logger.cxxm
-    include/sock_addr.cxxm
-    include/tcp_connection.cxxm
-    include/tcp_server.cxxm
-    include/timestamp.cxxm
+    include/muduo/muduo.cxxm
+    include/muduo/buffer.cxxm
+    include/muduo/eventloop.cxxm
+    include/muduo/logger.cxxm
+    include/muduo/sock_addr.cxxm
+    include/muduo/tcp_connection.cxxm
+    include/muduo/tcp_server.cxxm
+    include/muduo/timestamp.cxxm
     PRIVATE
     FILE_SET internal_modules TYPE CXX_MODULES FILES
     src/acceptor.cxxm
