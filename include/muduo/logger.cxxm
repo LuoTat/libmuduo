@@ -55,7 +55,7 @@ template <typename... Args>
 inline void LOG_FATAL(std::format_string<Args...> fmt, Args&&... args)
 {
     LOG<LogLevel::FATAL>(fmt, std::forward<Args>(args)...);
-    std::exit(-1);
+    std::abort();
 }
 
 template <typename... Args>

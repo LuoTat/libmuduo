@@ -313,7 +313,9 @@ void TcpConnection::send(const std::span<const std::byte>& data)
                         // 则需要记录错误日志
                         if (errno != EAGAIN)
                         {
-                            LOG_ERROR("write() failed! error:{}", std::strerror(errno));
+                            LOG_ERROR(
+                                "write() failed! error:{}", std::error_code(errno, std::generic_category()).message()
+                            );
                             // 如果对端断开或管道错误,则直接返回
                             if (errno == ECONNRESET || errno == EPIPE)
                             {

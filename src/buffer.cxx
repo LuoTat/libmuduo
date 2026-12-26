@@ -108,7 +108,7 @@ ssize_t Buffer::read(int fd)
 
     if (ret < 0)
     {
-        LOG_ERROR("readv() failed! error:{}", std::strerror(errno));
+        LOG_ERROR("readv() failed! error:{}", std::error_code(errno, std::generic_category()).message());
         // m_buffer 够存储读出来的数据
     }
     else if (std::cmp_less_equal(ret, write_size))
@@ -130,7 +130,7 @@ ssize_t Buffer::write(int fd) const
     ssize_t ret {::write(fd, peek(), get_read_size())};
     if (ret < 0)
     {
-        LOG_ERROR("write() failed! error:{}", std::strerror(errno));
+        LOG_ERROR("write() failed! error:{}", std::error_code(errno, std::generic_category()).message());
     }
     LOG_FUNC_END();
     return ret;

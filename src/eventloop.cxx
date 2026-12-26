@@ -29,7 +29,7 @@ EventLoop::EventLoop(): m_id {m_next_id++}, m_epoll {std::make_unique<EPoll>()}
     m_wakeup_fd = eventfd(0, EFD_NONBLOCK | EFD_CLOEXEC);
     if (m_wakeup_fd < 0)
     {
-        LOG_FATAL("eventfd() failed! error:{}", std::strerror(errno));
+        LOG_FATAL("eventfd() failed! error:{}", std::error_code(errno, std::generic_category()).message());
     }
 
     m_wakeup_channel = std::make_unique<Channel>(m_wakeup_fd, m_epoll.get());
@@ -40,7 +40,11 @@ EventLoop::EventLoop(): m_id {m_next_id++}, m_epoll {std::make_unique<EPoll>()}
             eventfd_t one {};
             if (eventfd_read(m_wakeup_fd, &one))
             {
-                LOG_ERROR("EventLoop[{}] eventfd_read() failed! error:{}", m_id, std::strerror(errno));
+                LOG_ERROR(
+                    "EventLoop[{}] eventfd_read() failed! error:{}",
+                    m_id,
+                    std::error_code(errno, std::generic_category()).message()
+                );
             }
             LOG_FUNC_END("EventLoop REventCallback");
         }
@@ -108,7 +112,11 @@ void EventLoop::wakeup()
     LOG_FUNC_BEGIN();
     if (eventfd_write(m_wakeup_fd, 1) != 0)
     {
-        LOG_ERROR("EventLoop[{}] eventfd_write() failed! error:{}", m_id, std::strerror(errno));
+        LOG_ERROR(
+            "EventLoop[{}] eventfd_write() failed! error:{}",
+            m_id,
+            std::error_code(errno, std::generic_category()).message()
+        );
     }
     LOG_FUNC_END();
 }

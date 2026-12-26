@@ -19,7 +19,7 @@ int create_sockfd()
     int sockfd {socket(AF_INET, SOCK_STREAM | SOCK_NONBLOCK | SOCK_CLOEXEC, IPPROTO_TCP)};
     if (sockfd < 0)
     {
-        ltt::LOG_FATAL("socket() failed! error:{}", std::strerror(errno));
+        ltt::LOG_FATAL("socket() failed! error:{}", std::error_code(errno, std::generic_category()).message());
     }
     ltt::LOG_FUNC_END();
     return sockfd;

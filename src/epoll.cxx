@@ -50,7 +50,7 @@ EPoll::EPoll(): m_epoll_fd {epoll_create1(EPOLL_CLOEXEC)}
     LOG_FUNC_BEGIN();
     if (m_epoll_fd < 0)
     {
-        LOG_FATAL("epoll_create1() failed! error:{}", std::strerror(errno));
+        LOG_FATAL("epoll_create1() failed! error:{}", std::error_code(errno, std::generic_category()).message());
     }
     m_epoll_events.resize(16);
     LOG_FUNC_END();
@@ -100,7 +100,7 @@ Timestamp EPoll::poll(std::chrono::milliseconds ms, std::vector<Channel*>& ready
         if (saved_errno != EINTR)
         {
             errno = saved_errno;
-            LOG_ERROR("epoll_wait() failed! error:{}", std::strerror(errno));
+            LOG_ERROR("epoll_wait() failed! error:{}", std::error_code(errno, std::generic_category()).message());
         }
     }
     LOG_FUNC_END();
@@ -164,15 +164,15 @@ void EPoll::update_epoll(Channel* channel, int flag) const
     {
         if (flag == EPOLL_CTL_ADD)
         {
-            LOG_FATAL("epoll_ctl() add failed! error:{}", std::strerror(errno));
+            LOG_FATAL("epoll_ctl() add failed! error:{}", std::error_code(errno, std::generic_category()).message());
         }
         else if (flag == EPOLL_CTL_MOD)
         {
-            LOG_FATAL("epoll_ctl() mod failed! error:{}", std::strerror(errno));
+            LOG_FATAL("epoll_ctl() mod failed! error:{}", std::error_code(errno, std::generic_category()).message());
         }
         else
         {
-            LOG_ERROR("epoll_ctl() del failed! error:{}", std::strerror(errno));
+            LOG_ERROR("epoll_ctl() del failed! error:{}", std::error_code(errno, std::generic_category()).message());
         }
     }
     LOG_FUNC_END();

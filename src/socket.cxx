@@ -26,7 +26,7 @@ void Socket::bind(SockAddress addr) const
     auto sock_addr {addr.get_sock_addr()};
     if (::bind(m_sockfd, std::bit_cast<sockaddr*>(&sock_addr), sizeof(sockaddr_in)) != 0)
     {
-        LOG_FATAL("bind() failed! error:{}", std::strerror(errno));
+        LOG_FATAL("bind() failed! error:{}", std::error_code(errno, std::generic_category()).message());
     }
     LOG_INFO("socket of fd:{} has bind to [{}]", m_sockfd, addr.get_ip_with_port());
     LOG_FUNC_END();
@@ -37,7 +37,7 @@ void Socket::listen() const
     LOG_FUNC_BEGIN();
     if (::listen(m_sockfd, 1024) != 0)
     {
-        LOG_FATAL("listen() failed! error:{}", std::strerror(errno));
+        LOG_FATAL("listen() failed! error:{}", std::error_code(errno, std::generic_category()).message());
     }
     LOG_INFO("socket of fd:{} is listening", m_sockfd);
     LOG_FUNC_END();
@@ -56,7 +56,7 @@ int Socket::accept(SockAddress& peer_addr) const
     }
     else
     {
-        LOG_ERROR("accept4 failed! error:{}", std::strerror(errno));
+        LOG_ERROR("accept4 failed! error:{}", std::error_code(errno, std::generic_category()).message());
     }
     LOG_FUNC_END();
     return connfd;
@@ -77,7 +77,7 @@ void Socket::shutdown_write() const
         }
         else
         {
-            LOG_ERROR("shutdown_write failed! error:{}", std::strerror(errno));
+            LOG_ERROR("shutdown_write failed! error:{}", std::error_code(errno, std::generic_category()).message());
         }
         LOG_FUNC_END();
     }

@@ -40,7 +40,7 @@ TcpServer::TcpServer(EventLoop* loop, SockAddress addr, std::string name):
 
             if (getsockname(connfd, std::bit_cast<sockaddr*>(&local_addr), &addrlen))
             {
-                LOG_ERROR("getsockname() failed! error:{}", std::strerror(errno));
+                LOG_ERROR("getsockname() failed! error:{}", std::error_code(errno, std::generic_category()).message());
             }
 
             auto conn_tcp {

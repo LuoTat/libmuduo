@@ -30,7 +30,7 @@ std::string SockAddress::get_ip() const
     ip.resize(INET_ADDRSTRLEN);
     if (inet_ntop(AF_INET, &m_sock_addr.sin_addr, ip.data(), ip.size()) == nullptr)
     {
-        LOG_ERROR("inet_ntop() failed! error:{}", std::strerror(errno));
+        LOG_ERROR("inet_ntop() failed! error:{}", std::error_code(errno, std::generic_category()).message());
         return {};
     }
 
@@ -45,7 +45,7 @@ std::string SockAddress::get_ip_with_port() const
     ip.resize(INET_ADDRSTRLEN);
     if (inet_ntop(AF_INET, &m_sock_addr.sin_addr, ip.data(), ip.size()) == nullptr)
     {
-        LOG_ERROR("inet_ntop() failed! error:{}", std::strerror(errno));
+        LOG_ERROR("inet_ntop() failed! error:{}", std::error_code(errno, std::generic_category()).message());
         return {};
     }
 

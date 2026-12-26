@@ -12,8 +12,7 @@ EventLoopThreadPool::EventLoopThreadPool(EventLoop* loop, std::string name):
     m_base_loop {loop}, m_name {std::move(name)}
 {}
 
-EventLoopThreadPool::~EventLoopThreadPool()
-{}
+EventLoopThreadPool::~EventLoopThreadPool() = default;
 
 void EventLoopThreadPool::start(const ThreadInitCallback& cb)
 {
