@@ -3,73 +3,73 @@ AlignAfterOpenBracket: true
 AccessModifierOffset: -4
 AlignArrayOfStructures: None
 AlignConsecutiveAssignments:
-    Enabled: true
-    AcrossEmptyLines: false
-    AcrossComments: false
-    AlignCompound: true
-    AlignFunctionDeclarations: true
-    AlignFunctionPointers: false
-    PadOperators: true
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: false
+  AlignCompound: true
+  AlignFunctionDeclarations: true
+  AlignFunctionPointers: false
+  PadOperators: true
 AlignConsecutiveBitFields:
-    Enabled: true
-    AcrossEmptyLines: false
-    AcrossComments: false
-    AlignCompound: true
-    AlignFunctionDeclarations: true
-    AlignFunctionPointers: false
-    PadOperators: true
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: false
+  AlignCompound: true
+  AlignFunctionDeclarations: true
+  AlignFunctionPointers: false
+  PadOperators: true
 AlignConsecutiveDeclarations:
-    Enabled: true
-    AcrossEmptyLines: false
-    AcrossComments: false
-    AlignCompound: true
-    AlignFunctionDeclarations: true
-    AlignFunctionPointers: true
-    PadOperators: false
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: false
+  AlignCompound: true
+  AlignFunctionDeclarations: true
+  AlignFunctionPointers: true
+  PadOperators: false
 AlignConsecutiveMacros:
-    Enabled: true
-    AcrossEmptyLines: false
-    AcrossComments: false
-    AlignCompound: true
-    AlignFunctionDeclarations: true
-    AlignFunctionPointers: true
-    PadOperators: true
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: false
+  AlignCompound: true
+  AlignFunctionDeclarations: true
+  AlignFunctionPointers: true
+  PadOperators: true
 AlignConsecutiveShortCaseStatements:
-    Enabled: true
-    AcrossEmptyLines: false
-    AcrossComments: false
-    AlignCaseArrows: true
-    AlignCaseColons: true
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: false
+  AlignCaseArrows: true
+  AlignCaseColons: true
 AlignConsecutiveTableGenBreakingDAGArgColons:
-    Enabled: true
-    AcrossEmptyLines: false
-    AcrossComments: false
-    AlignCompound: true
-    AlignFunctionDeclarations: true
-    AlignFunctionPointers: true
-    PadOperators: true
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: false
+  AlignCompound: true
+  AlignFunctionDeclarations: true
+  AlignFunctionPointers: true
+  PadOperators: true
 AlignConsecutiveTableGenCondOperatorColons:
-    Enabled: true
-    AcrossEmptyLines: false
-    AcrossComments: false
-    AlignCompound: true
-    AlignFunctionDeclarations: true
-    AlignFunctionPointers: true
-    PadOperators: true
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: false
+  AlignCompound: true
+  AlignFunctionDeclarations: true
+  AlignFunctionPointers: true
+  PadOperators: true
 AlignConsecutiveTableGenDefinitionColons:
-    Enabled: true
-    AcrossEmptyLines: false
-    AcrossComments: false
-    AlignCompound: true
-    AlignFunctionDeclarations: true
-    AlignFunctionPointers: true
-    PadOperators: true
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: false
+  AlignCompound: true
+  AlignFunctionDeclarations: true
+  AlignFunctionPointers: true
+  PadOperators: true
 AlignEscapedNewlines: LeftWithLastLine
 AlignOperands: AlignAfterOperator
 AlignTrailingComments:
-    AlignPPAndNotPP: true
-    Kind: Always
-    OverEmptyLines: 1
+  AlignPPAndNotPP: true
+  Kind: Always
+  OverEmptyLines: 1
 AllowAllArgumentsOnNextLine: true
 AllowAllParametersOfDeclarationOnNextLine: true
 AllowBreakBeforeNoexceptSpecifier: Never
@@ -87,31 +87,31 @@ AllowShortNamespacesOnASingleLine: false
 AlwaysBreakAfterDefinitionReturnType: None
 AlwaysBreakBeforeMultilineStrings: false
 AttributeMacros:
-    - __capability
+  - __capability
 BinPackArguments: false
 BinPackLongBracedList: true
 BinPackParameters: OnePerLine
 BitFieldColonSpacing: Both
 BracedInitializerIndentWidth: -1
 BraceWrapping:
-    AfterCaseLabel: true
-    AfterClass: true
-    AfterControlStatement: Always
-    AfterEnum: true
-    AfterExternBlock: true
-    AfterFunction: true
-    AfterNamespace: true
-    AfterObjCDeclaration: true
-    AfterStruct: true
-    AfterUnion: true
-    BeforeCatch: true
-    BeforeElse: true
-    BeforeLambdaBody: true
-    BeforeWhile: true
-    IndentBraces: false
-    SplitEmptyFunction: false
-    SplitEmptyRecord: false
-    SplitEmptyNamespace: false
+  AfterCaseLabel: true
+  AfterClass: true
+  AfterControlStatement: Always
+  AfterEnum: true
+  AfterExternBlock: true
+  AfterFunction: true
+  AfterNamespace: true
+  AfterObjCDeclaration: true
+  AfterStruct: true
+  AfterUnion: true
+  BeforeCatch: true
+  BeforeElse: true
+  BeforeLambdaBody: true
+  BeforeWhile: true
+  IndentBraces: false
+  SplitEmptyFunction: false
+  SplitEmptyRecord: false
+  SplitEmptyNamespace: false
 BreakAdjacentStringLiterals: true
 BreakAfterAttributes: Always
 BreakAfterJavaFieldAnnotations: true
@@ -153,25 +153,25 @@ EnumTrailingComma: Leave
 ExperimentalAutoDetectBinPacking: false
 FixNamespaceComments: true
 ForEachMacros:
-    - foreach
-    - Q_FOREACH
-    - BOOST_FOREACH
+  - foreach
+  - Q_FOREACH
+  - BOOST_FOREACH
 IfMacros:
-    - KJ_IF_MAYBE
+  - KJ_IF_MAYBE
 IncludeBlocks: Preserve
 IncludeCategories:
-    - Regex: '^"(llvm|llvm-c|clang|clang-c)/'
-      Priority: 2
-      SortPriority: 0
-      CaseSensitive: false
-    - Regex: '^(<|"(gtest|gmock|isl|json)/)'
-      Priority: 3
-      SortPriority: 0
-      CaseSensitive: false
-    - Regex: ".*"
-      Priority: 1
-      SortPriority: 0
-      CaseSensitive: false
+  - Regex: '^"(llvm|llvm-c|clang|clang-c)/'
+    Priority: 2
+    SortPriority: 0
+    CaseSensitive: false
+  - Regex: '^(<|"(gtest|gmock|isl|json)/)'
+    Priority: 3
+    SortPriority: 0
+    CaseSensitive: false
+  - Regex: ".*"
+    Priority: 1
+    SortPriority: 0
+    CaseSensitive: false
 IncludeIsMainRegex: "(Test)?$"
 IncludeIsMainSourceRegex: ""
 IndentAccessModifiers: false
@@ -188,24 +188,24 @@ InsertBraces: false
 InsertNewlineAtEOF: false
 InsertTrailingCommas: None
 IntegerLiteralSeparator:
-    Binary: 0
-    BinaryMinDigitsInsert: 0
-    BinaryMaxDigitsRemove: 0
-    Decimal: 0
-    DecimalMinDigitsInsert: 0
-    DecimalMaxDigitsRemove: 0
-    Hex: 0
-    HexMinDigitsInsert: 0
-    HexMaxDigitsRemove: 0
-    BinaryMinDigits: 0
-    DecimalMinDigits: 0
-    HexMinDigits: 0
+  Binary: 0
+  BinaryMinDigitsInsert: 0
+  BinaryMaxDigitsRemove: 0
+  Decimal: 0
+  DecimalMinDigitsInsert: 0
+  DecimalMaxDigitsRemove: 0
+  Hex: 0
+  HexMinDigitsInsert: 0
+  HexMaxDigitsRemove: 0
+  BinaryMinDigits: 0
+  DecimalMinDigits: 0
+  HexMinDigits: 0
 JavaScriptQuotes: Double
 JavaScriptWrapImports: true
 KeepEmptyLines:
-    AtEndOfFile: false
-    AtStartOfBlock: true
-    AtStartOfFile: true
+  AtEndOfFile: false
+  AtStartOfBlock: true
+  AtStartOfFile: true
 KeepFormFeed: false
 LambdaBodyIndentation: Signature
 LineEnding: LF
@@ -215,10 +215,10 @@ MainIncludeChar: Quote
 MaxEmptyLinesToKeep: 4
 NamespaceIndentation: None
 NumericLiteralCase:
-    ExponentLetter: Upper
-    HexDigit: Upper
-    Prefix: Upper
-    Suffix: Upper
+  ExponentLetter: Upper
+  HexDigit: Upper
+  Prefix: Upper
+  Suffix: Upper
 ObjCBinPackProtocolList: Auto
 ObjCBlockIndentWidth: 4
 ObjCBreakBeforeNestedBlockParam: true
@@ -242,16 +242,16 @@ PointerAlignment: Left
 PPIndentWidth: -1
 QualifierAlignment: Custom
 QualifierOrder:
-    [
-        "inline",
-        "static",
-        "const",
-        "friend",
-        "constexpr",
-        "volatile",
-        "restrict",
-        "type",
-    ]
+  [
+    "inline",
+    "static",
+    "const",
+    "friend",
+    "constexpr",
+    "volatile",
+    "restrict",
+    "type",
+  ]
 ReferenceAlignment: Pointer
 ReflowComments: Never
 RemoveBracesLLVM: false
@@ -264,9 +264,9 @@ SeparateDefinitionBlocks: Always
 ShortNamespaceLines: 1
 SkipMacroDefinitionBody: false
 SortIncludes:
-    Enabled: true
-    IgnoreCase: false
-    IgnoreExtension: false
+  Enabled: true
+  IgnoreCase: false
+  IgnoreExtension: false
 SortJavaStaticImport: After
 SortUsingDeclarations: LexicographicNumeric
 SpaceAfterCStyleCast: false
@@ -282,17 +282,17 @@ SpaceBeforeInheritanceColon: false
 SpaceBeforeJsonColon: true
 SpaceBeforeParens: Custom
 SpaceBeforeParensOptions:
-    AfterControlStatements: true
-    AfterForeachMacros: true
-    AfterFunctionDefinitionName: false
-    AfterFunctionDeclarationName: false
-    AfterIfMacros: true
-    AfterNot: false
-    AfterOverloadedOperator: false
-    AfterPlacementOperator: false
-    AfterRequiresInClause: false
-    AfterRequiresInExpression: false
-    BeforeNonEmptyParentheses: false
+  AfterControlStatements: true
+  AfterForeachMacros: true
+  AfterFunctionDefinitionName: false
+  AfterFunctionDeclarationName: false
+  AfterIfMacros: true
+  AfterNot: false
+  AfterOverloadedOperator: false
+  AfterPlacementOperator: false
+  AfterRequiresInClause: false
+  AfterRequiresInExpression: false
+  BeforeNonEmptyParentheses: false
 SpaceBeforeRangeBasedForLoopColon: true
 SpaceBeforeSquareBrackets: false
 SpaceInEmptyBraces: Never
@@ -300,31 +300,31 @@ SpacesBeforeTrailingComments: 4
 SpacesInAngles: Never
 SpacesInContainerLiterals: false
 SpacesInLineCommentPrefix:
-    Minimum: 1
-    Maximum: -1
+  Minimum: 1
+  Maximum: -1
 SpacesInParens: Custom
 SpacesInParensOptions:
-    ExceptDoubleParentheses: false
-    InCStyleCasts: false
-    InConditionalStatements: false
-    InEmptyParentheses: false
-    Other: false
+  ExceptDoubleParentheses: false
+  InCStyleCasts: false
+  InConditionalStatements: false
+  InEmptyParentheses: false
+  Other: false
 SpacesInSquareBrackets: false
 Standard: Latest
 StatementAttributeLikeMacros:
-    - Q_EMIT
+  - Q_EMIT
 StatementMacros:
-    - Q_UNUSED
-    - QT_REQUIRE_VERSION
+  - Q_UNUSED
+  - QT_REQUIRE_VERSION
 TableGenBreakInsideDAGArg: DontBreak
 TabWidth: 4
 UseTab: Never
 VerilogBreakBetweenInstancePorts: true
 WhitespaceSensitiveMacros:
-    - BOOST_PP_STRINGIZE
-    - CF_SWIFT_NAME
-    - NS_SWIFT_NAME
-    - PP_STRINGIZE
-    - STRINGIZE
+  - BOOST_PP_STRINGIZE
+  - CF_SWIFT_NAME
+  - NS_SWIFT_NAME
+  - PP_STRINGIZE
+  - STRINGIZE
 WrapNamespaceBodyWithEmptyLines: Always
 ...
