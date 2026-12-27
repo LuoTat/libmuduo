@@ -1,5 +1,4 @@
 cmake_minimum_required(VERSION 4.5.2)
-
 project(libmuduo VERSION 1.0.0)
 
 add_library(muduo STATIC)
